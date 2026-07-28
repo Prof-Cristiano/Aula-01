@@ -1,0 +1,14 @@
+D:\2026 - 2 Sem\I2DS\Modulo 01 - Preparação do Ambiente\Aula-01\PrimeiroProjeto\bin\Debug\net10.0\PrimeiroProjeto.exe
+D:\2026 - 2 Sem\I2DS\Modulo 01 - Preparação do Ambiente\Aula-01\PrimeiroProjeto\bin\Debug\net10.0\PrimeiroProjeto.deps.json
+D:\2026 - 2 Sem\I2DS\Modulo 01 - Preparação do Ambiente\Aula-01\PrimeiroProjeto\bin\Debug\net10.0\PrimeiroProjeto.runtimeconfig.json
+D:\2026 - 2 Sem\I2DS\Modulo 01 - Preparação do Ambiente\Aula-01\PrimeiroProjeto\bin\Debug\net10.0\PrimeiroProjeto.dll
+D:\2026 - 2 Sem\I2DS\Modulo 01 - Preparação do Ambiente\Aula-01\PrimeiroProjeto\bin\Debug\net10.0\PrimeiroProjeto.pdb
+D:\2026 - 2 Sem\I2DS\Modulo 01 - Preparação do Ambiente\Aula-01\PrimeiroProjeto\obj\Debug\net10.0\PrimeiroProjeto.GeneratedMSBuildEditorConfig.editorconfig
+D:\2026 - 2 Sem\I2DS\Modulo 01 - Preparação do Ambiente\Aula-01\PrimeiroProjeto\obj\Debug\net10.0\PrimeiroProjeto.AssemblyInfoInputs.cache
+D:\2026 - 2 Sem\I2DS\Modulo 01 - Preparação do Ambiente\Aula-01\PrimeiroProjeto\obj\Debug\net10.0\PrimeiroProjeto.AssemblyInfo.cs
+D:\2026 - 2 Sem\I2DS\Modulo 01 - Preparação do Ambiente\Aula-01\PrimeiroProjeto\obj\Debug\net10.0\PrimeiroProjeto.csproj.CoreCompileInputs.cache
+D:\2026 - 2 Sem\I2DS\Modulo 01 - Preparação do Ambiente\Aula-01\PrimeiroProjeto\obj\Debug\net10.0\PrimeiroProjeto.dll
+D:\2026 - 2 Sem\I2DS\Modulo 01 - Preparação do Ambiente\Aula-01\PrimeiroProjeto\obj\Debug\net10.0\refint\PrimeiroProjeto.dll
+D:\2026 - 2 Sem\I2DS\Modulo 01 - Preparação do Ambiente\Aula-01\PrimeiroProjeto\obj\Debug\net10.0\PrimeiroProjeto.pdb
+D:\2026 - 2 Sem\I2DS\Modulo 01 - Preparação do Ambiente\Aula-01\PrimeiroProjeto\obj\Debug\net10.0\PrimeiroProjeto.genruntimeconfig.cache
+D:\2026 - 2 Sem\I2DS\Modulo 01 - Preparação do Ambiente\Aula-01\PrimeiroProjeto\obj\Debug\net10.0\ref\PrimeiroProjeto.dll
